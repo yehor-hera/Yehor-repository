@@ -1,17 +1,42 @@
-my_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-even_sum = 0
-odd_sum = 0
-for i in my_list:
-    if i % 2 == 0:
-        print("Парне число",i)
-        even_sum += i
-    else:
-        print("Непарне число",i)
-        odd_sum += i
-print("Сума парних чисел:", even_sum)
-print("Сума непарних чисел:", odd_sum)
+# number = int(input("Введіть число: "))
+# if number % 2 == 0:
+#     print(f"{number} є парним числом.")
+# else:
+#     print(f"{number} є непарним числом.")
 
-total = 1
-for i in my_list:
-    total *= i
-print("Добуток всіх чисел у списку:", total)
+
+# a = 10
+# b = 25
+# c = 15
+# if a >= b and a >= c:
+#     print(a)
+# elif b >= a and b >= c:
+#     print(b)
+# else:
+#     print(c)
+
+
+# num1 = float(input("Введіть перше число: "))
+# num2 = float(input("Введіть друге число: "))
+# op = input("Введіть операцію (+, -, *, /): ")
+# if op == "+":
+#     print(f"Результат: {num1 + num2}")
+# elif op == "-":
+#     print(f"Результат: {num1 - num2}")
+# elif op == "*":
+#     print(f"Результат: {num1 * num2}")
+# elif op == "/":
+#     if num2 != 0:
+#         print(f"Результат: {num1 / num2}")
+#     else:
+#         print("Помилка: ділення на нуль.")
+# else:
+#     print("Помилка: невідома операція.")
+
+
+# year = int(input("Введіть рік: "))
+# if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+#     print("Високосний")
+# else:
+#     print("Звичайний")
+
