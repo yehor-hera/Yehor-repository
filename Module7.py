@@ -66,9 +66,53 @@
 # print(grades)
 
         # ex. 7.2.6.
-tasks = ["пошта", "аптека"]
-more_tasks = ["банк", "ринок"]
-tasks.extend(more_tasks)
-done_task = tasks.pop(0)
-print("Виконано:", done_task)
-print("Залишилось:", tasks)
+# tasks = ["пошта", "аптека"]
+# more_tasks = ["банк", "ринок"]
+# tasks.extend(more_tasks)
+# done_task = tasks.pop(0)
+# print("Виконано:", done_task)
+# print("Залишилось:", tasks)
+
+        # ex. 7.3.1.
+# products = ["хліб", "сир", "молоко"]
+# if "молоко" in products:
+#     print("Молоко вже в списку")
+# else:
+#     print("Треба купити молоко")
+
+        # ex. 7.3.2.
+# votes = ["за", "проти", "за", "за", "утримався", "проти"]
+# for_count = votes.count("за")
+# against_count = votes.count("проти")
+# print("Голосів «за»:", for_count)
+# print("Голосів «проти»:", against_count)
+
+        # ex. 7.3.3.
+# grades = [9, 11, 7, 12, 10]
+# total = sum(grades)
+# average = total / len(grades)
+# lowest = min(grades)
+# highest = max(grades)
+# print("Сума оцінок:", total)
+# print("Середнє значення:", average)
+# print("Найменша оцінка:", lowest)
+# print("Найбільша оцінка:", highest)
+
+        # ex. 7.3.4.
+# prices = [320, 45, 999, 150, 75]
+# ascending = sorted(prices)
+# descending = sorted(prices, reverse=True)
+# print("За зростанням:", ascending)
+# print("За спаданням:", descending)
+
+        # ex. 7.3.5.
+# surnames = ["Шевченко", "Бондар", "Коваль", "Мельник"]
+# sorted_surnames = sorted(surnames)
+# print("Відсортований список:", sorted_surnames)
+# print("Оригінальний список:", surnames)
+
+        # ex. 7.3.6.
+prices = [89, 45, 120, 45, 300]
+min_price = min(prices)
+min_index = prices.index(min_price)
+print(f"Найдешевше: {min_price} грн, позиція {min_index}")
