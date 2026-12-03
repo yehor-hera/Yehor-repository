@@ -180,13 +180,84 @@
 # print(x == z, x is z, x is y)
 
          # ex. 7.5.4.
-base_menu = ["суп", "каша"]
-monday_menu = base_menu.copy()
-monday_menu.append("млинці")
-tuesday_menu = base_menu.copy()
-tuesday_menu.append("сирники")
-print("Базове меню:", base_menu)
-print("Меню на понеділок:", monday_menu)
-print("Меню на вівторок:", tuesday_menu)
+# base_menu = ["суп", "каша"]
+# monday_menu = base_menu.copy()
+# monday_menu.append("млинці")
+# tuesday_menu = base_menu.copy()
+# tuesday_menu.append("сирники")
+# print("Базове меню:", base_menu)
+# print("Меню на понеділок:", monday_menu)
+# print("Меню на вівторок:", tuesday_menu)
 
          # ex. 7.6.1.
+# table = [[1, 2, 3], [4, 5, 6]]
+# first_row = table[0]
+# item = table[1][2]
+# print("Перший рядок:", first_row)
+# print("2-й рядок, 3-й стовпець:", item)
+
+#          # ex. 7.6.2.
+# matrix = [[3, 1, 4], [1, 5, 9], [2, 6, 5]]
+# for row in matrix:
+#     print(*row)
+
+#          # ex. 7.6.3.
+# matrix = [[3, 1, 4], [1, 5, 9], [2, 6, 5]]
+# total = 0
+# for row in matrix:
+#     for number in row:
+#         total += number
+# print(f"Сума: {total}")    
+
+#          # ex. 7.6.4.
+# hall = [[0, 0, 0], [0, 0, 0]]
+# hall[1][2] = 1
+# for row in hall:
+#     print(*row)
+
+# #          # ex. 7.6.5.
+# grades = [[10, 12, 11], [6, 8, 7], [9, 9, 12]]
+# for number, student_grades in enumerate(grades, start=1):
+#     average = sum(student_grades) / len(student_grades)
+#     print(f"Учень {number}: {average:.1f}")
+
+# #          ex. 7.6.6.
+# m = [
+#     [3, 1, 4],
+#     [1, 5, 9],
+#     [2, 6, 5],
+# ]
+# diagonal_sum = 0
+# for i in range(len(m)):
+#     diagonal_sum += m[i][i]
+# print(f"Сума головної діагоналі: {diagonal_sum}")
+
+#           ex. 7.7.1.
+# print([x ** 3 for x in range(1, 6)])
+
+#           ex. 7.7.2.
+# words = ["кіт", "черепаха", "пес"]
+# lengths = [len(word) for word in words]
+# print(lengths)
+
+#           ex. 7.7.3.
+# odd_numbers = [x for x in range(1, 21) if x % 2 != 0]
+# print(odd_numbers)
+
+#           ex. 7.7.4.
+# words = ["кіт", "пес", "кава", "сир", "книга"]
+# k_words = [word for word in words if word.startswith("к")]
+# print(k_words)
+
+#           ex. 7.7.5.
+# text = "Тел: 067-123-45-67"
+# digits = [int(ch) for ch in text if ch.isdigit()]
+# print("Цифри:", digits)
+# print("Сума:", sum(digits))
+
+#           ex. 7.7.6.
+# scores = [75, 40, 90, 59, 60]
+# statuses = ["зараховано" if score >= 60 else "не зараховано" for score in scores]
+# print(statuses)
+
+#           ex. 7.8.1.
