@@ -112,7 +112,49 @@
 # print("Оригінальний список:", surnames)
 
         # ex. 7.3.6.
-prices = [89, 45, 120, 45, 300]
-min_price = min(prices)
-min_index = prices.index(min_price)
-print(f"Найдешевше: {min_price} грн, позиція {min_index}")
+# prices = [89, 45, 120, 45, 300]
+# min_price = min(prices)
+# min_index = prices.index(min_price)
+# print(f"Найдешевше: {min_price} грн, позиція {min_index}")
+
+        # ex. 7.4.1.
+# friends = ["Оля", "Тарас", "Яна"]
+# for friend in friends:
+#     print(f"Привіт, {friend}!")
+
+         # ex. 7.4.2.
+# temperatures = [3, 7, 5, 9, 6]
+# total = 0
+# for temp in temperatures:
+#     total += temp
+# average = total / len(temperatures)
+# print(f"Середня: {average}")
+
+         # ex. 7.4.3.
+# steps = ["Закип'ятити воду", "Засипати макарони", "Варити 10 хвилин"]
+# for number, step in enumerate(steps, start=1):
+#     print(f"{number}. {step}")
+
+         # ex. 7.4.4.
+# grades = [7, 10, 12, 5, 11, 9]
+# high_grades = []
+# for grade in grades:
+#     if grade >= 10:
+#         high_grades.append(grade)
+# print("Оцінки 10 і вище:", high_grades)
+
+         # ex. 7.4.5.
+# prices = [100, 250, 80]
+# for i in range(len(prices)):
+#     prices[i] = round(prices[i] * 1.1)
+# print(prices)
+
+         # ex. 7.4.6.
+words = ["кіт", "черепаха", "пес", "папуга"]
+longest_word = words[0]
+longest_number = 1
+for number, word in enumerate(words, start=1):
+    if len(word) > len(longest_word):
+        longest_word = word
+        longest_number = number
+print(f"Найдовше: {longest_word} (номер {longest_number})")
