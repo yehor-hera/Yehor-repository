@@ -261,3 +261,28 @@
 # print(statuses)
 
 #           ex. 7.8.1.
+# text = "яблуко груша слива"
+# fruits = text.split()
+# for fruit in fruits:
+#     print(fruit)
+
+#           ex. 7.8.2.  
+# sentence = "Python простий і дуже популярний"
+# words = sentence.split()
+# print(f"Слів: {len(words)}")
+
+#           ex. 7.8.3.
+# numbers = [int(x) for x in input("Введіть числа через пробіл: ").split()]
+# print("Сума:", sum(numbers))
+
+#           ex. 7.8.4.
+# parts = ["2026", "11", "12"]
+# date_str = "-".join(parts)
+# print(date_str)
+
+#           ex. 7.8.5.
+sentence = "я люблю python"
+capitalized_words = [word.capitalize() for word in sentence.split()]
+result = " ".join(capitalized_words)
+print(result)
+
