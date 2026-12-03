@@ -354,3 +354,4 @@
 # print(is_valid_code("ABC1234"))  # Виведе False (немає маленьких літер)
 # print(is_valid_code("code"))     # Виведе False (занадто короткий і без цифр)
 # print(is_valid_code("secure7"))  # Виведе True (усі умови виконано)
+

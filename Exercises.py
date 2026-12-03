@@ -3,7 +3,7 @@ def multiplication_or_sum(num1, num2):
   if product <= 1000:
     return product
   else:
-    return num1 + num2
+    return num1 + num2,
 res1 = multiplication_or_sum(20, 30)
 print(f"The result is {res1}")
 res2 = multiplication_or_sum(40, 30)
