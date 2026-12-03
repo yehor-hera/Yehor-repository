@@ -150,11 +150,43 @@
 # print(prices)
 
          # ex. 7.4.6.
-words = ["кіт", "черепаха", "пес", "папуга"]
-longest_word = words[0]
-longest_number = 1
-for number, word in enumerate(words, start=1):
-    if len(word) > len(longest_word):
-        longest_word = word
-        longest_number = number
-print(f"Найдовше: {longest_word} (номер {longest_number})")
+# words = ["кіт", "черепаха", "пес", "папуга"]
+# longest_word = words[0]
+# longest_number = 1
+# for number, word in enumerate(words, start=1):
+#     if len(word) > len(longest_word):
+#         longest_word = word
+#         longest_number = number
+# print(f"Найдовше: {longest_word} (номер {longest_number})")
+
+         # ex. 7.5.1.
+# a = [1, 2]
+# b = a.copy()
+# b.append(3)
+# print(a)
+# print(b)
+
+         # ex. 7.5.2.
+# grades = [10, 8, 11]
+# backup_grades = grades.copy()
+# grades.clear()
+# print("Резервна копія:", backup_grades)
+# print("Оригінал:", grades)
+
+         # ex. 7.5.3.
+# x = [5, 6]
+# y = x
+# z = x[:]
+# print(x == z, x is z, x is y)
+
+         # ex. 7.5.4.
+base_menu = ["суп", "каша"]
+monday_menu = base_menu.copy()
+monday_menu.append("млинці")
+tuesday_menu = base_menu.copy()
+tuesday_menu.append("сирники")
+print("Базове меню:", base_menu)
+print("Меню на понеділок:", monday_menu)
+print("Меню на вівторок:", tuesday_menu)
+
+         # ex. 7.6.1.
