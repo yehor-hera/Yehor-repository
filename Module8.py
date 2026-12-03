@@ -26,3 +26,25 @@
 #     print(f"{index}. {city}")
 
             # ex. 8.2.1.
+# rgb = (255, 128, 0)
+# new_rgb = (rgb[0], 200, *rgb[2:])
+# print(new_rgb)
+
+            # ex. 8.2.2.
+# team = ("Андрій", "Марія")
+# updated_team = team + ("Тарас",)
+# print(updated_team)
+
+            # ex. 8.2.3.
+# temps = (12, 8, 15, 10)
+# sorted_temps = tuple(sorted(temps))
+# print(sorted_temps)
+
+            # ex. 8.2.5.
+# products = ("хліб", "сир", "молоко")
+# temp_list = list(products)
+# temp_list.remove("сир")
+# updated_products = tuple(temp_list)
+# print(updated_products)
+
+            # ex. 8.3.1.
