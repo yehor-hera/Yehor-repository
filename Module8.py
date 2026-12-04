@@ -48,3 +48,39 @@
 # print(updated_products)
 
             # ex. 8.3.1.
+# city = ("Одеса", "Чорне море", 1794)
+# name, sea, founded = city
+# print(f"{name}: {sea}, засн. {founded}")
+
+            # ex. 8.3.2.
+# left = "ліво"
+# right = "право"
+# left, right = right, left
+# print(left, right)
+
+            # ex. 8.3.3.
+# basket = [("хліб", 28), ("молоко", 42), ("сир", 95)]
+# for item, price in basket:
+#     print(f"{item}: {price} грн")
+
+            # ex. 8.3.4.
+# basket = [("хліб", 28), ("молоко", 42), ("сир", 95)]
+# total = 0
+# for item, price in basket:
+#     total += price
+# print(f"Разом: {total} грн")
+
+            # ex. 8.3.5.
+# room = (8, 5)
+# width, length = room
+# area = width * length
+# perimeter = 2 * (width + length)
+# print(f"Площа: {area} кв. м")
+# print(f"Периметр: {perimeter} м")
+
+            # ex. 8.3.6.
+# a = 1
+# b = 2
+# c = 3
+# a, b, c = b, c, a
+# print(a, b, c)
