@@ -86,6 +86,69 @@
 # print(a, b, c)
 
             # ex. 8.4.1.
-days = 45
-weeks, rem_days = divmod(days, 7)
-print(f"{weeks} тижнів і {rem_days} дні")
+# days = 45
+# weeks, rem_days = divmod(days, 7)
+# print(f"{weeks} тижнів і {rem_days} дні")
+
+            # ex. 8.4.2.
+# total_kopecks = 1375
+# hryvnias, kopecks = divmod(total_kopecks, 100)
+# print(f"{hryvnias} грн {kopecks} коп.")
+
+            # ex. 8.4.3.
+# grades = [(10, "Марко"), (12, "Віра"), (8, "Денис")]
+# sorted_grades = sorted(grades, reverse=True)
+# for score, name in sorted_grades:
+#     print(f"{name} — {score}")
+
+               # ex. 8.4.4.
+# matches = [("Динамо", 3), ("Шахтар", 1), ("Карпати", 2)]
+# best_team = ""
+# max_goals = -1
+# for team, goals in matches:
+#     if goals > max_goals:
+#         max_goals = goals
+#         best_team = team
+# print(f"Найбільше голів: {best_team} ({max_goals})") 
+
+               # ex. 8.4.5.
+# busy = {(0, 0), (2, 3), (4, 1)}
+# cells_to_check = [(2, 3), (1, 1)]
+# for cell in cells_to_check:
+#     status = "Зайнято" if cell in busy else "Вільно"
+#     print(f"{cell}: {status}")
+
+               # ex. 8.5.1.
+# numbers = [5, 3, 5, 1, 3, 5, 8]
+# unique_numbers = set(numbers)
+# count = len(unique_numbers)
+# print(count)
+
+               # ex. 8.5.2.
+# cities = ["Харків", "Дніпро", "Харків", "Полтава", "Дніпро"]
+# sorted_unique_cities = sorted(set(cities))
+# print(sorted_unique_cities)
+
+               # ex. 8.5.3.
+# word = "паляниця"
+# total_letters = len(word)
+# unique_letters = len(set(word))
+# print(f"Усього літер: {total_letters}")
+# print(f"Різних літер: {unique_letters}")
+# if unique_letters < total_letters:
+#     print("Є повтори")
+# else:
+#     print("Без повторів")
+
+               # ex. 8.5.4.
+# members = {"Оля", "Марко", "Віра"}
+# print("Марко" in members)
+# print("Денис" in members) 
+# 
+#                # ex. 8.5.5.
+# genres = ["драма", "комедія", "драма", "жахи", "комедія"]
+# unique_sorted_genres = sorted(set(genres))
+# for number, genre in enumerate(unique_sorted_genres, start=1):
+#     print(f"{number}. {genre}")
+
+            # ex. 8.6.1.  
