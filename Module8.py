@@ -151,4 +151,70 @@
 # for number, genre in enumerate(unique_sorted_genres, start=1):
 #     print(f"{number}. {genre}")
 
-            # ex. 8.6.1.  
+            # ex. 8.6.1.
+# skills = set()
+# skills.add("Python")
+# skills.add("Git")
+# skills.add("Python")
+# print(len(skills))
+
+            # ex. 8.6.2.
+# products = {"молоко", "яйця", "борошно", "цукор"}
+# products.remove("яйця")
+# sorted_products = sorted(products)
+# print(sorted_products)
+
+            # ex. 8.6.3.
+# products = {"молоко", "яйця", "борошно", "цукор"}
+# products.discard("сіль")
+# print(len(products))
+
+            # ex. 8.6.4.
+# grades = set()
+# for _ in range(4):
+#     score = int(input("Оцінка: "))
+#     grades.add(score)
+# print(f"Різних оцінок: {len(grades)}")
+
+            # ex. 8.6.5.
+# numbers = [3, 1, 3, 2, 1, 4]
+# seen = set()
+# unique_ordered = []
+# for num in numbers:
+#     if num not in seen:
+#         seen.add(num)
+#         unique_ordered.append(num)
+# print(unique_ordered)
+
+            # ex. 8.7.1.
+# ana = {"Дюна", "Аватар", "Мавка"}
+# ivan = {"Мавка", "Дюна", "Шрек"}
+# common_movies = sorted(ana & ivan)
+# print(common_movies)
+
+            # ex. 8.7.2.
+# ana = {"Дюна", "Аватар", "Мавка"}
+# ivan = {"Мавка", "Дюна", "Шрек"}
+# only_ana = ana - ivan
+# print(sorted(only_ana))
+
+            # ex. 8.7.3.
+# ana = {"Дюна", "Аватар", "Мавка"}
+# ivan = {"Мавка", "Дюна", "Шрек"}
+# all_movies = sorted(ana | ivan)
+# print(all_movies)
+
+            # ex. 8.7.4.
+# basket1 = ["яблука", "груші", "сливи"]
+# basket2 = ["сливи", "яблука", "груші", "яблука"]
+# print(set(basket1) == set(basket2))
+
+            # ex. 8.7.5.
+# correct = {1, 3, 4}
+# chosen = {1, 2, 4}
+# guessed = sorted(correct & chosen) 
+# extra = sorted(chosen - correct)
+# missed = sorted(correct - chosen)
+# print(f"Вгадав: {guessed}")
+# print(f"Обрав зайве: {extra}")
+# print(f"Пропустив: {missed}")
