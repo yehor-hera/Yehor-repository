@@ -213,3 +213,37 @@
 # print(prices_uah)
 
               # ex. 9.7.1.
+# profile = {"name": "Тарас", "age": 16}
+# profile.update({"age": 17, "city": "Дніпро"})
+# print(profile)
+
+              # ex. 9.7.2.
+# first = {"lang": "en"}
+# second = {}
+# first.setdefault("lang", "uk")
+# second.setdefault("lang", "uk")
+# print(first)
+# print(second)
+
+              # ex. 9.7.3.
+# cart = {"яблука": 2, "банани": 3}
+# cart_copy = cart.copy()
+# cart_copy["яблука"] = 5
+# print("Оригінал:", cart)
+# print("Копія:", cart_copy)
+
+              # ex. 9.7.4.
+# words = ["сон", "день", "ніч", "ранок", "вечір", "обід"]
+# grouped = {}
+# for word in words:
+#     grouped.setdefault(len(word), []).append(word)
+# print(grouped)
+
+              # ex. 9.7.5.
+shop1 = {"хліб": 40, "молоко": 25}
+shop2 = {"молоко": 30, "сир": 12}
+total_sales = shop1.copy()
+for item, qty in shop2.items():
+    total_sales[item] = total_sales.get(item, 0) + qty
+print("Загальні продажі:", total_sales)
+print("shop1 без змін:", shop1)
