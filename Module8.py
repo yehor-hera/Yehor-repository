@@ -84,3 +84,8 @@
 # c = 3
 # a, b, c = b, c, a
 # print(a, b, c)
+
+            # ex. 8.4.1.
+days = 45
+weeks, rem_days = divmod(days, 7)
+print(f"{weeks} тижнів і {rem_days} дні")
