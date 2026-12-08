@@ -147,3 +147,43 @@
 #     return first, last
 # first, last = split_name("Тарас Шевченко")
 # print(f"Ім'я: {first}, прізвище: {last}")
+
+#         ex. 10.5.1.
+# def welcome(name, city="Київ"):
+#     print(f"{name} з міста {city}")
+# welcome("Оля")
+# welcome("Тарас", "Полтава")
+
+#         ex. 10.5.2.
+# def price_with_vat(price, vat=20):
+#     return price * (1 + vat / 100)
+# print(price_with_vat(100))
+# print(price_with_vat(100, vat=7))
+
+#         ex. 10.5.3.
+# def make_line(length=10, symbol="-"):
+#     return symbol * length
+# print(make_line())
+# print(make_line(5, "*"))
+# print(make_line(symbol="="))
+
+#         ex. 10.5.4.
+# def book_ticket(city, date, seats):
+#     print(f"{city}, {date}, місць: {seats}")
+# book_ticket(date="01.09", seats=3, city="Харків")
+
+#         ex. 10.5.5.
+# def order_pizza(name, size=30, extra_cheese=False):
+#     cheese_text = "з додатковим сиром" if extra_cheese else "без додаткового сиру"
+#     print(f"Піца {name}, {size} см, {cheese_text}")
+# order_pizza("Маргарита")
+# order_pizza("Пепероні", extra_cheese=True)
+# order_pizza("Гавайська", 40)
+
+#         ex. 10.5.6.
+# def countdown(start=5, step=1):
+#     for num in range(start, 0, -step):
+#         print(num, end=" ")
+#     print()
+# countdown()
+# countdown(10, step=3)
