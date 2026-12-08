@@ -66,3 +66,84 @@
 #         print(n * i, end=" ")
 #     print()
 # table_row(3)
+
+#         ex. 10.3.1.
+# def triple(n):
+#     return n * 3
+# print(triple(4) + triple(5))
+
+#         ex. 10.3.2.
+# import math
+# def circle_area(r):
+#     return round(math.pi * r ** 2, 2)
+# print(circle_area(3))
+
+#         ex. 10.3.3.
+# def full_name(first, last):
+#     return f"{last} {first}"
+# print(full_name("Тарас", "Шевченко"))
+
+#         ex. 10.3.4.
+# def average(a, b, c):
+#     return (a + b + c) / 3
+# print(average(10, 11, 12))
+
+#         ex. 10.3.5.
+# def total(price, qty):
+#     return price * qty
+# bill = total(25, 4) + total(30, 2)
+# print(bill)
+
+#         ex. 10.3.6.
+# def uah_to_usd(uah, rate):
+#     return round(uah / rate, 2)
+# print(uah_to_usd(1000, 41.5))
+
+#         ex. 10.4.1.
+# def max_of_two(a, b):
+#     if a > b:
+#         return a
+#     return b
+# print(max_of_two(3, 8))
+
+#         ex. 10.4.2.
+# def ticket_price(age):
+#     if age < 7:
+#         return 0
+#     elif age < 18:
+#         return 50
+#     else:
+#         return 100
+# print(ticket_price(5))
+# print(ticket_price(12))
+# print(ticket_price(30))
+
+#         ex. 10.4.3.
+# def is_vowel(letter):
+#     return letter.lower() in "аеєиіїоуюя"
+# print(is_vowel("О"))
+# print(is_vowel("б"))
+
+#         ex. 10.4.4.
+# def rect(w, h):
+#     area = w * h
+#     perimeter = 2 * (w + h)
+#     return area, perimeter
+# area, perimeter = rect(4, 3)
+# print(f"Площа: {area}, периметр: {perimeter}")
+
+#         ex. 10.4.5.
+# def first_negative(numbers):
+#     for num in numbers:
+#         if num < 0:
+#             return num
+#     return None
+# print(first_negative([3, 5, -2, -7]))
+# print(first_negative([1, 2]))
+
+#         ex. 10.4.6.
+# def split_name(full):
+#     first, last = full.split()
+#     return first, last
+# first, last = split_name("Тарас Шевченко")
+# print(f"Ім'я: {first}, прізвище: {last}")
