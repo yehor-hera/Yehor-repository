@@ -54,15 +54,15 @@
 
 
 # #         ex. 10.2.5.
-def print_receipt(product, price, qty):
-    total = price * qty
-    print(f"{product}: {qty} x {price} = {total} грн")
-print_receipt("Яблука", 25, 3)
+# def print_receipt(product, price, qty):
+#     total = price * qty
+#     print(f"{product}: {qty} x {price} = {total} грн")
+# print_receipt("Яблука", 25, 3)
 
 
 # #         ex. 10.2.6.
-def table_row(n):
-    for i in range(1, 6):
-        print(n * i, end=" ")
-    print()
-table_row(3)
+# def table_row(n):
+#     for i in range(1, 6):
+#         print(n * i, end=" ")
+#     print()
+# table_row(3)
