@@ -187,3 +187,74 @@
 #     print()
 # countdown()
 # countdown(10, step=3)
+
+#         ex. 10.6.1.
+# def cube(n):
+#     """Повертає куб числа n."""
+#     return n ** 3
+# print(cube(3))
+# print(cube.__doc__)
+
+#         ex. 10.6.2.
+# def double(x):
+#     return x * 2
+# def quadruple(x):
+#     return double(double(x))
+# print(quadruple(5))
+
+#         ex. 10.6.3.
+# def is_adult(age):
+#     return age >= 18
+# def can_buy_ticket(age, has_money):
+#     return is_adult(age) and has_money
+# print(can_buy_ticket(20, True))
+# print(can_buy_ticket(16, True))
+
+#         ex. 10.6.4.
+# def border(n):
+#     return "+" + "-" * n + "+"
+# def frame(text):
+#     line = border(len(text))
+#     print(line)
+#     print(f"|{text}|")
+#     print(line)
+# frame("Привіт!")
+
+#         ex. 10.6.5.
+# def average(numbers):
+#     return sum(numbers) / len(numbers)
+# def report(name, grades):
+#     avg = average(grades)
+#     print(f"{name}: середній бал {avg}")
+# report("Оля", [10, 11, 12, 9])
+
+#         ex. 10.7.2.
+# def calc():
+#     total = 40 + 55
+#     return total
+# result = calc()
+# print("Разом:", result)
+
+#         ex. 10.7.3.
+# def deposit(balance, amount):
+#     return balance + amount
+# balance = 0
+# balance = deposit(balance, 500)
+# balance = deposit(balance, 200)
+# print(f"Баланс: {balance}")
+
+#         ex. 10.7.4.
+# VAT = 20
+# def price_with_vat(price):
+#     return price * (1 + VAT / 100)
+# print(price_with_vat(250))
+
+#         ex. 10.7.5.
+# def add_grade(grades, grade):
+#     grades.append(grade)
+# journal = []
+# add_grade(journal, 10)
+# add_grade(journal, 12)
+# add_grade(journal, 9)
+# print(journal)
+# print(len(journal))
