@@ -25,8 +25,21 @@
 # max_temp("Київ", 3, 7, -1, 5)
 
         # ex. 11.1.5.
-def join_words(*words, sep=" "):
-    return sep.join(words)
-print(join_words("я", "люблю", "Python"))
-print(join_words("2026", "11", "12", sep="-"))
+# def join_words(*words, sep=" "):
+#     return sep.join(words)
+# print(join_words("я", "люблю", "Python"))
+# print(join_words("2026", "11", "12", sep="-"))
 
+        # ex. 11.2.1.
+# def print_settings(**settings):
+#     for key, value in settings.items():
+#         print(f"{key} = {value}")
+# print_settings(theme="темна", font=14)
+
+        # ex. 11.2.2.
+def rect_area(w, h):
+    return w * h
+sizes = [4, 6]
+print(rect_area(*sizes))
+
+        # ex. 11.2.3.
