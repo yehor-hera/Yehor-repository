@@ -105,3 +105,65 @@
 # bank()
 
         # ex. 11.4.1.
+# def greet(name):
+#     print(f"Привіт, {name}!")
+# hello = greet
+# hello("Оля")
+
+        # ex. 11.4.2.
+# triple = lambda x: x * 3
+# print(triple(5))
+
+        # ex. 11.4.3.
+# rect_area = lambda w, h: w * h
+# print(rect_area(3, 4))
+
+        # ex. 11.4.4.
+# def apply_twice(func, x):
+#     return func(func(x))
+# print(apply_twice(lambda x: x + 10, 5))
+# print(apply_twice(lambda x: x * 2, 3))
+
+        # ex. 11.4.5.
+# converters = {
+#     "км → м": lambda x: x * 1000,
+#     "год → хв": lambda x: x * 60,
+# }
+# value = 3
+# for label, convert in converters.items():
+#     print(f"{label}: {convert(value)}")
+
+            # ex. 11.5.1.
+# words = ["яблуко", "кіт", "груша", "ок"]
+# sorted_words = sorted(words, key=len)
+# print(sorted_words)
+
+            # ex. 11.5.2.
+# cities = ["Київ", "Дніпро", "Запоріжжя", "Львів"]
+# longest_city = max(cities, key=len)
+# print(longest_city)
+
+            # ex. 11.5.3.
+# numbers = [1, 2, 3, 4]
+# squares = list(map(lambda x: x ** 2, numbers))
+# print(squares)
+
+            # ex. 11.5.4.
+# words = ["кава", "чай", "какао", "сік"]
+# k_words = list(filter(lambda word: word.startswith("к"), words))
+# print(k_words)
+
+            # ex. 11.5.5.
+# prices = {"хліб": 28, "сир": 120, "молоко": 42}
+# sorted_items = sorted(prices.items(), key=lambda item: item[1])
+# for name, price in sorted_items:
+#     print(f"{name} — {price} грн")
+
+            # ex. 11.5.6.
+# people = [("Оля", 17), ("Тарас", 19), ("Іра", 18), ("Макс", 16)]
+# adults = filter(lambda person: person[1] >= 18, people)
+# sorted_adults = sorted(adults, key=lambda person: person[1])
+# names = list(map(lambda person: person[0], sorted_adults))
+# print(names)
+
+            # ex. 11.6.1.
