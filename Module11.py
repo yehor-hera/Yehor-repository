@@ -167,3 +167,79 @@
 # print(names)
 
             # ex. 11.6.1.
+# def sum_to(n):
+#     if n <= 1:
+#         return n
+#     return n + sum_to(n - 1)
+# print(sum_to(100))
+
+            # ex. 11.6.2.
+# def count_digits(n):
+#     n = abs(n)
+#     if n < 10:
+#         return 1
+#     return 1 + count_digits(n // 10)
+# print(count_digits(2026))
+
+            # ex. 11.6.3.
+# def power(base, exp):
+#     if exp == 0:
+#         return 1
+#     return base * power(base, exp - 1)
+# print(power(2, 10))  # 1024
+# print(power(5, 0))
+
+            # ex. 11.6.4.
+# def fib(n):
+#     if n <= 0:
+#         return 0
+#     if n == 1:
+#         return 1
+#     return fib(n - 1) + fib(n - 2)
+# first_10_fib = [fib(i) for i in range(10)]
+# print(first_10_fib)
+
+            # ex. 11.6.5.
+# def is_palindrome(word):
+#     if len(word) <= 1:
+#         return True
+#     if word[0] != word[-1]:
+#         return False
+#     return is_palindrome(word[1:-1])
+# for w in ["казак", "мама", "радар"]:
+#     print(f"{w}: {is_palindrome(w)}")
+
+            # ex. 11.7.1.
+# def area(w: float, h: float) -> float:
+#     return w * h
+# print(area(2.5, 4))
+
+            # ex. 11.7.2.
+# def is_even(n: int) -> bool:
+#     return n % 2 == 0
+# print(is_even(8))
+# print(is_even(3))
+
+            # ex. 11.7.3.
+# def initials(full_name: str) -> str:
+#     parts = full_name.split()
+#     return " ".join(f"{part[0].upper()}." for part in parts)
+# print(initials("Тарас Шевченко"))
+
+            # ex. 11.7.4.
+# def count_words(text: str) -> dict[str, int]:
+#     counts: dict[str, int] = {}
+#     for word in text.split():
+#         counts[word] = counts.get(word, 0) + 1
+#     return counts
+# print(count_words("кіт пес кіт"))
+
+            # ex. 11.7.5.
+# def safe_divide(a: float, b: float) -> float | None:
+#     if b == 0:
+#         return None
+#     return a / b
+# print(safe_divide(10, 4))  # 2.5
+# print(safe_divide(1, 0))
+
+            # ex. 11.8.1.
