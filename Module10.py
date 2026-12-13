@@ -258,3 +258,59 @@
 # add_grade(journal, 9)
 # print(journal)
 # print(len(journal))
+
+#         ex. 10.8.1.
+# def room_area(width, length):
+#     return width * length
+# def laminate_cost(area, price_m2):
+#     return area * price_m2
+# area = room_area(4, 5)
+# cost = laminate_cost(area, 450)
+# print(f"Площа: {area} м², вартість: {cost} грн.")
+
+#         ex. 10.8.2.
+# def get_discount(total):
+#     if total >= 1000:
+#         return 10
+#     elif total >= 500:
+#         return 5
+#     return 0
+# def final_total(total):
+#     discount = get_discount(total)
+#     return total * (1 - discount / 100)
+# for amount in (1200, 600, 300):
+#     print(f"{amount} -> {final_total(amount)}")
+
+  #         ex. 10.8.3.
+# def ask_number(prompt):
+#     return int(input(prompt))
+# def main():
+#     a = ask_number("Введіть перше число: ")
+#     b = ask_number("Введіть друге число: ")
+#     print("Сума:", a + b)
+# main()  
+
+  #         ex. 10.8.4.
+# VOWELS = "аеєиіїоуюя"
+# def count_vowels(word):
+#     return sum(1 for ch in word.lower() if ch in VOWELS)
+# def describe(word):
+#     count = count_vowels(word)
+#     print(f"У слові «{word}» {count} голосних.")
+# describe("програма")
+
+  #         ex. 10.8.5.
+# def letter(score):
+#     if score >= 90:
+#         return "A"
+#     elif score >= 80:
+#         return "B"
+#     elif score >= 70:
+#         return "C"
+#     return "D"
+# def print_journal(journal):
+#     for name, score in journal.items():
+#         grade = letter(score)
+#         print(f"{name}: {score} ({grade})")
+# students = {"Оля": 95, "Тарас": 72, "Іра": 85}
+# print_journal(students)
