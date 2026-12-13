@@ -243,3 +243,25 @@
 # print(safe_divide(1, 0))
 
             # ex. 11.8.1.
+# def add_grade(grade: int, grades: list[int] | None = None) -> list[int]:
+#     if grades is None:
+#         grades = []
+#     grades.append(grade)
+#     return grades
+# print(add_grade(10))  # [10]
+# print(add_grade(12))
+
+            # ex. 11.8.2.
+# def add_contact(
+#     name: str,
+#     phone: str,
+#     book: dict[str, str] | None = None,
+# ) -> dict[str, str]:
+#     if book is None:
+#         book = {}
+#     book[name] = phone
+#     return book
+# first_book = add_contact("Олена", "+380501112233")
+# second_book = add_contact("Максим", "+380674445566")
+# print(first_book)   # {'Олена': '+380501112233'}
+# print(second_book)
