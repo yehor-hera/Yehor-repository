@@ -73,13 +73,11 @@
 # print(content)
 
            # ex. 13.2.5.
-def add_entry(text):
-    with open("diary.txt", "a", encoding="utf-8") as file:
-        file.write(f"- {text}\n")
-add_entry("Прокинувся і випив каву")
-add_entry("Попрактикував Python та роботу з файлами")
-add_entry("Запланував вечірню прогулянку")
-with open("diary.txt", "r", encoding="utf-8") as file:
-    print(file.read())
-
-               # ex. 13.2.6.
+# def add_entry(text):
+#     with open("diary.txt", "a", encoding="utf-8") as file:
+#         file.write(f"- {text}\n")
+# add_entry("Прокинувся і випив каву")
+# add_entry("Попрактикував Python та роботу з файлами")
+# add_entry("Запланував вечірню прогулянку")
+# with open("diary.txt", "r", encoding="utf-8") as file:
+#     print(file.read())
