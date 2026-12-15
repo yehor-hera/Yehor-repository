@@ -37,3 +37,49 @@
 # print(f"Символів: {len(content)}")
 
            # ex. 13.2.1.
+# with open("day.txt", "w", encoding="utf-8") as file:
+#     file.write("Понеділок")
+# with open("day.txt", "w", encoding="utf-8") as file:
+#     file.write("Вівторок")
+# with open("day.txt", "r", encoding="utf-8") as file:
+#     content = file.read()
+# print(content)
+
+           # ex. 13.2.2.
+# with open("shop.txt", "w", encoding="utf-8") as file:
+#     file.write("хліб\n")
+#     file.write("сир\n")
+# with open("shop.txt", "a", encoding="utf-8") as file:
+#     file.write("яблука\n")
+# with open("shop.txt", "r", encoding="utf-8") as file:
+#     content = file.read()
+# print(content)
+
+           # ex. 13.2.3.
+# for _ in range(2):
+#     try:
+#         with open("unique.txt", "x", encoding="utf-8") as file:
+#             pass
+#         print("Створено")
+#     except FileExistsError:
+#         print("Вже існує")
+
+           # ex. 13.2.4.
+# with open("numbers.txt", "w", encoding="utf-8") as file:
+#     for num in range(1, 6):
+#         file.write(str(num) + "\n")
+# with open("numbers.txt", "r", encoding="utf-8") as file:
+#     content = file.read()
+# print(content)
+
+           # ex. 13.2.5.
+def add_entry(text):
+    with open("diary.txt", "a", encoding="utf-8") as file:
+        file.write(f"- {text}\n")
+add_entry("Прокинувся і випив каву")
+add_entry("Попрактикував Python та роботу з файлами")
+add_entry("Запланував вечірню прогулянку")
+with open("diary.txt", "r", encoding="utf-8") as file:
+    print(file.read())
+
+               # ex. 13.2.6.
