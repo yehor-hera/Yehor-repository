@@ -62,3 +62,65 @@
 # print(f"{t.celsius} {t.fahrenheit}")
 
         # ex. 15.3.1.
+# class Cat:
+#     def __init__(self, name):
+#         self.name = name
+#     def meow(self):
+#         print(f"{self.name}: Мяу!")
+# c = Cat("Мурка")
+# c.meow()
+
+        # ex. 15.3.2.
+# import math
+# class Circle:
+#     def __init__(self, radius):
+#         self.radius = radius
+#     def area(self):
+#         return round(math.pi * self.radius**2, 2)
+#     def length(self):
+#         return round(2 * math.pi * self.radius, 2)
+# c = Circle(3)
+# print(f"{c.area()} {c.length()}")
+
+        # ex. 15.3.3.
+# class Student:
+#     def __init__(self, name, grades):
+#         self.name = name
+#         self.grades = grades
+#     def average(self):
+#         return sum(self.grades) / len(self.grades)
+# s = Student("Оля", [10, 8, 12])
+# print(f"{s.name}: {s.average()}")
+
+        # ex. 15.3.4.
+# class Rectangle:
+#     def __init__(self, width, height):
+#         self.width = width
+#         self.height = height
+#     def area(self):
+#         return self.width * self.height
+#     def perimeter(self):
+#         return 2 * (self.width + self.height)
+#     def describe(self):
+#         return f"{self.width}x{self.height}: площа {self.area()}, периметр {self.perimeter()}"
+# r = Rectangle(3, 7)
+# print(r.describe())
+
+        # ex. 15.3.5.
+# class Greeter:
+#     def __init__(self, name):
+#         self.name = name
+#     def greet(self, hour):
+#         if hour < 12:
+#             period = "Доброго ранку"
+#         elif hour < 18:
+#             period = "Доброго дня"
+#         else:
+#             period = "Доброго вечора"
+#         return f"{period}, {self.name}!"
+# g = Greeter("Оля")
+# print(g.greet(9))
+# print(g.greet(14))
+# print(g.greet(20))
+
+        # ex. 15.4.1.
