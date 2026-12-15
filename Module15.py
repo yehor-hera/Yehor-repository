@@ -124,3 +124,88 @@
 # print(g.greet(20))
 
         # ex. 15.4.1.
+# class Lamp:
+#     def __init__(self):
+#         self.is_on = False
+#     def turn_on(self):
+#         self.is_on = True
+#     def turn_off(self):
+#         self.is_on = False
+#     def status(self):
+#         if self.is_on:
+#             print("Лампа увімкнена")
+#         else:
+#             print("Лампа вимкнена")
+# lamp = Lamp()
+# lamp.status()
+# lamp.turn_on()
+# lamp.status()
+# lamp.turn_off()
+# lamp.status()
+
+        # ex. 15.4.2.
+# class Wallet:
+#     def __init__(self, money):
+#         self.money = money
+#     def add(self, amount):
+#         self.money += amount
+#     def spend(self, amount):
+#         if amount > self.money:
+#             print("Не вистачає грошей")
+#         else:
+#             self.money -= amount
+# w = Wallet(100)
+# w.add(50)
+# w.spend(200)
+# w.spend(120)
+# print(w.money)
+
+        # ex. 15.4.3.
+# class Car:
+#     def __init__(self, brand):
+#         self.brand = brand
+#         self.km = 0
+#     def drive(self, distance):
+#         self.km += distance
+# car1 = Car("Toyota")
+# car2 = Car("Honda")
+# car1.drive(45)
+# car1.drive(30)
+# car2.drive(120)
+# print(f"{car1.brand}: {car1.km} км")
+# print(f"{car2.brand}: {car2.km} км")
+
+        # ex. 15.4.4.
+# class Playlist:
+#     def __init__(self):
+#         self.songs = []
+#     def add(self, song):
+#         self.songs.append(song)
+#     def count(self):
+#         return len(self.songs)
+#     def show(self):
+#         for index, song in enumerate(self.songs, start=1):
+#             print(f"{index}. {song}")
+# p = Playlist()
+# p.add("Обійми")
+# p.add("Місто")
+# p.add("Не йди")
+# print(f"Кількість пісень: {p.count()}")
+# p.show()
+
+        # ex. 15.4.5.
+# class Student:
+#     def __init__(self, name, grades):
+#         self.name = name
+#         self.grades = grades
+#     def average(self):
+#         if not self.grades:
+#             return 0
+#         return sum(self.grades) / len(self.grades)
+# students = [
+#     Student("Оля", [10, 9, 11]),
+#     Student("Ніна", [12, 11]),
+#     Student("Максим", [8, 10, 9]),
+# ]
+# best = max(students, key=lambda s: s.average())
+# print(f"Найкращий: {best.name} ({best.average()})")
