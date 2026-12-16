@@ -218,3 +218,8 @@
 # print(f"Вгадав: {guessed}")
 # print(f"Обрав зайве: {extra}")
 # print(f"Пропустив: {missed}")
+
+            # ex. 8.7.6.
+# target_word = "літо"
+# source_word = "політика"
+# print(set(target_word) <= set(source_word))

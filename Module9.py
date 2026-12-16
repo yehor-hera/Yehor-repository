@@ -240,10 +240,10 @@
 # print(grouped)
 
               # ex. 9.7.5.
-shop1 = {"хліб": 40, "молоко": 25}
-shop2 = {"молоко": 30, "сир": 12}
-total_sales = shop1.copy()
-for item, qty in shop2.items():
-    total_sales[item] = total_sales.get(item, 0) + qty
-print("Загальні продажі:", total_sales)
-print("shop1 без змін:", shop1)
+# shop1 = {"хліб": 40, "молоко": 25}
+# shop2 = {"молоко": 30, "сир": 12}
+# total_sales = shop1.copy()
+# for item, qty in shop2.items():
+#     total_sales[item] = total_sales.get(item, 0) + qty
+# print("Загальні продажі:", total_sales)
+# print("shop1 без змін:", shop1)

@@ -281,8 +281,12 @@
 # print(date_str)
 
 #           ex. 7.8.5.
-sentence = "я люблю python"
-capitalized_words = [word.capitalize() for word in sentence.split()]
-result = " ".join(capitalized_words)
-print(result)
+# sentence = "я люблю python"
+# capitalized_words = [word.capitalize() for word in sentence.split()]
+# result = " ".join(capitalized_words)
+# print(result)
 
+#           ex. 7.8.6.
+# text = "python цикли списки"
+# hashtags = " ".join([f"#{word}" for word in text.split()])
+# print(hashtags)
