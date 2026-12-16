@@ -209,3 +209,112 @@
 # ]
 # best = max(students, key=lambda s: s.average())
 # print(f"Найкращий: {best.name} ({best.average()})")
+
+        # ex. 15.5.1.
+# class Pizza:
+#     currency = "грн"
+#     def __init__(self, name, price):
+#         self.name = name
+#         self.price = price
+#     def show(self):
+#         print(f"{self.name}: {self.price} {self.currency}")
+# p = Pizza("Маргарита", 180)
+# p.show()
+
+        # ex. 15.5.2.
+# class Dog:
+#     count = 0
+#     def __init__(self, name):
+#         self.name = name
+#         Dog.count += 1
+# d1 = Dog("Бім")
+# d2 = Dog("Рекс")
+# d3 = Dog("Чарлі")
+# print(f"Собак: {Dog.count}")
+
+        # ex. 15.5.3.
+# class Product:
+#     vat = 20
+#     def __init__(self, name, price):
+#         self.name = name
+#         self.price = price
+#     def price_with_vat(self):
+#         return self.price * (1 + self.vat / 100)
+# p = Product("Книга", 100)
+# print(p.price_with_vat())
+
+        # ex. 15.5.4.
+# class Bus:
+#     wheels = 6
+# a = Bus()
+# b = Bus()
+# a.wheels = 8
+# Bus.wheels = 4
+# print(a.wheels, b.wheels)
+
+        # ex. 15.5.5.
+# class Basket:
+#     def __init__(self):
+#         self.items = []
+#     def add(self, item):
+#         self.items.append(item)
+# a = Basket()
+# b = Basket()
+# a.add("хліб")
+# b.add("сир")
+# print(a.items)
+# print(b.items)
+
+        # ex. 15.6.1.
+# class Dog:
+#     def __init__(self, name, age):
+#         self.name = name
+#         self.age = age
+#     def __str__(self):
+#         return f"{self.name} ({self.age} р.)"
+# rex = Dog("Рекс", 3)
+# print(rex)
+
+        # ex. 15.6.2.
+# class Product:
+#     def __init__(self, name, price):
+#         self.name = name
+#         self.price = price
+#     def __str__(self):
+#         return f"{self.name} — {self.price:.2f} грн"
+# milk = Product("Молоко", 42.5)
+# print(milk)
+
+        # ex. 15.6.3.
+# class Clock:
+#     def __init__(self, hours, minutes):
+#         self.hours = hours
+#         self.minutes = minutes
+#     def __str__(self):
+#         return f"{self.hours:02d}:{self.minutes:02d}"
+# t = Clock(9, 5)
+# print(t)
+
+        # ex. 15.6.4.
+# class Student:
+#     def __init__(self, name, grades):
+#         self.name = name
+#         self.grades = grades
+#     def average(self):
+#         if not self.grades:
+#             return 0
+#         return sum(self.grades) / len(self.grades)
+#     def __str__(self):
+#         avg = self.average()
+#         return f"{self.name}: {len(self.grades)} оцінки, середній бал {avg:.2f}"
+# s = Student("Оля", [10, 10, 11])
+# print(s)
+
+        # ex. 15.6.5.
+# class Ticket:
+#     def __init__(self, film, row):
+#         self.film = film
+#         self.row = row
+#     def __str__(self):
+#         return f"Квиток на «{self.film}», ряд {self.row}"
+# print(Ticket("Мавка", 5))
