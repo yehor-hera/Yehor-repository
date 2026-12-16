@@ -104,16 +104,58 @@
 # print(c.name, c.age, c.color)
 
         # ex. 16.2.5.
-class Customer:
-    def price(self, amount):
-        return amount
-class VipCustomer(Customer):
-    def price(self, amount):
-        base_price = super().price(amount)
-        return base_price * 0.85
-regular = Customer()
-vip = VipCustomer()
-print(regular.price(1000))
-print(vip.price(1000))
+# class Customer:
+#     def price(self, amount):
+#         return amount
+# class VipCustomer(Customer):
+#     def price(self, amount):
+#         base_price = super().price(amount)
+#         return base_price * 0.85
+# regular = Customer()
+# vip = VipCustomer()
+# print(regular.price(1000))
+# print(vip.price(1000))
 
         # ex. 16.3.1.
+# class Cat:
+#     def speak(self):
+#         return "Мяу"
+# class Dog:
+#     def speak(self):
+#         return "Гав"
+# class Cow:
+#     def speak(self):
+#         return "Му"
+# animals = [Cat(), Dog(), Cow()]
+# for animal in animals:
+#     print(animal.speak())
+
+        # ex. 16.3.2.
+# class CashPayment:
+#     def pay(self, amount):
+#         print(f"Готівкою: {amount} грн")
+# class CardPayment:
+#     def pay(self, amount):
+#         fee = amount * 0.01
+#         print(f"Карткою: {amount} грн (комісія {fee} грн) (1%)")
+# payments = [CashPayment(), CardPayment()]
+# for method in payments:
+#     method.pay(250)
+
+        # ex. 16.3.3.
+# def count_types(items):
+#     strings = 0
+#     numbers = 0
+#     other = 0
+#     for item in items:
+#         if isinstance(item, str):
+#             strings += 1
+#         elif not isinstance(item, bool) and isinstance(item, (int, float)):
+#             numbers += 1
+#         else:
+#             other += 1
+#     print(f"рядків: {strings}, чисел: {numbers}, інше: {other}")
+# data = [1, "a", 2.5, None, "b", True, [3]]
+# count_types(data)
+
+        # ex. 16.4.1.
